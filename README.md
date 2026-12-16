@@ -1,91 +1,51 @@
-<!-- ###
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img alt="Vedansh Mishra. Software engineer at CrimsonLogic, Bengaluru. Backend systems and developer tools." src="./assets/header-light.svg" width="100%">
+</picture>
 
-<img align="center" height="200" width="600" src="https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724526e3c3d7.gif"  /> -->
+I'm a software engineer at **CrimsonLogic**, where I own the migration of a legacy JSP monolith to React and Spring Boot: frontend modules, REST APIs, and the Keycloak authentication that holds the hybrid system together. I also designed GitHub Copilot agents that trace legacy code paths and translate them, which cut module migration turnaround by **60%**.
 
-###
+Outside work I build developer tools and learn by shipping.
 
-<h2 align="center">👋 Hey there! I'm Vedansh - A Full Stack Developer Crafting Digital Experiences from India</h2>
+### ■ Selected work
 
-🚀 I'm a final-year Computer Science B.Tech student at Rajiv Gandhi Institute of Petroleum and Technology (an Institute of National Importance) in India. Originally from Lucknow, I'm now actively seeking development roles to begin my professional career after graduation.
+<table>
+  <tr>
+    <td width="28%" valign="top">
+      <a href="https://github.com/vedanshmdev/ctx-bridge"><b>ctx-bridge</b></a><br>
+      <sub><code>TypeScript</code> <code>Node.js</code> <code>MCP SDK</code></sub>
+    </td>
+    <td valign="top">
+      Switch between Claude Code and Codex CLI without losing the thread. A local-first CLI and stdio MCP server that compiles live coding context into a <b>~350-token handoff</b>.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://github.com/vedanshmdev/RateLab"><b>RateLab</b></a> · <a href="https://ratelab.vercel.app/">live ↗</a><br>
+      <sub><code>React</code> <code>Spring Boot</code> <code>Redis</code> <code>Docker</code></sub>
+    </td>
+    <td valign="top">
+      An interactive simulator for <b>five rate-limiting algorithms</b>, backed by atomic Redis Lua scripts. Send requests and watch each one get allowed or throttled with a 429.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://github.com/vedanshmdev/githubfolio"><b>GitHubfolio</b></a> · <a href="https://github-folio.vercel.app/">live ↗</a><br>
+      <sub><code>Next.js</code> <code>NextAuth</code> <code>Gemini</code> <code>AWS EC2</code></sub>
+    </td>
+    <td valign="top">
+      AI-powered dashboards that turn a GitHub profile into something developers and recruiters can read. Used by <b>1,300+ people</b>.
+    </td>
+  </tr>
+</table>
 
-💡 Always exploring new tech by diving into open-source codebases. Focused on Full-stack development and cloud computing.
+### ■ Day to day
 
-🚀 Created [GitHubFolio](https://www.githubfolio.in/), an AI-powered tool that analyzes GitHub profiles for code quality, documentation, and security, with 1500+ visitors since launch.
+`Java` `Spring Boot` `React` `Redux` `TypeScript` `Node.js` `Redis` `Docker` `Keycloak` `Nginx`
 
-📬 Let's connect:
+### ■ Elsewhere
 
-- Email: [vedanshmdev@gmail.com](mailto:vedanshmdev@gmail.com)
-- Check out my socials below
+[Email](mailto:vedanshmdev@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/vedanshmdev/) &nbsp;·&nbsp; [X](https://x.com/vedanshmdev)
+<!-- Add the portfolio link once it is deployed: &nbsp;·&nbsp; [Portfolio](https://your-domain) -->
 
-###
-
-<div style="align:left; padding-left:20px; margin-bottom:20px">
-  <a href="https://www.linkedin.com/in/vedansh2001/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-  <a href="https://vedanshdev.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=portfolio&logo=portfolio&label=&color=red&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Portfolio"  />
-  </a>
-  <a href="https://twitter.com/vedanshm2001" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Twitter&logo=X&label=&color=1DA1F2&logoColor=black&labelColor=&style=for-the-badge" height="35" alt="twitter logo"  />
-  </a>
-</div>
-
-
-<div align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=vedansh2001&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=vedansh2001&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
-
-
-
-<div style="display:flex; justify-content:space-between; align-items: center; margin-bottom: 30px; margin-top: 15px">
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-plain-wordmark.svg" height="50" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-plain-wordmark.svg" height="50" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="50" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" height="50" alt="react logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/next-%23404d59?style=for-the-badge&logo=next&logoColor=white" alt="Next.js">
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-plain-wordmark.svg" height="50" alt="node.js logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Ex-%23404d59?style=for-the-badge&logo=express&logoColor=white" alt="Express.js">
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" height="50" alt="postman logo"  />
-  <img width="12" />  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-plain-wordmark.svg" height="50" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/kafka-%23404d59?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Express.js">
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-line-wordmark.svg" height="50" alt="AWS logo"  />
-  <img width="12" />  
-  <img src="https://img.shields.io/badge/Prisma-%23404d59?style=for-the-badge&logo=prisma&logoColor=white" alt="prisma logo">
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="50" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-plain-wordmark.svg" height="50" alt="docker logo"  />
-</div>
-
-<!-- <img src="https://github-readme-streak-stats.herokuapp.com?user=vedansh2001&theme=tokyonight&hide_border=true" height="155" alt="GitHub Streak" /> -->
-
-###
-
-<br clear="both">
-
-<img src="https://raw.githubusercontent.com/vedansh2001/vedansh2001/output/snake.svg" alt="Snake animation" />
-
-###
-
-<p align="center">Toatal visitors</p>
-
-###
-
-<div align="center">
-  <img src="https://profile-counter.glitch.me/vedansh2001/count.svg?"  />
-</div>
-
-###
+<sub>B.Tech CSE, RGIPT (2025) · Qualified IIT JEE Advanced 2021</sub>
